@@ -9,6 +9,8 @@ ten     = remain2 // 10
 remain3 = remain2 % 10
 five    = remain3 // 5
 remain4 = remain3 % 5
-one     = remain4
+two     = remain4 // 2
+remain5 = remain4 % 2
+one     = remain5
 
-print("One Hundred tk notes:", hundred, "\nFifty tk notes:", fifty, "\nTen tk notes:", ten, "\nFive tk notes:", five, "\nOne tk notes:", one)
+print("One Hundred tk notes:", hundred, "\nFifty tk notes:", fifty, "\nTen tk notes:", ten, "\nFive tk notes:", five, "\nTwo tk notes", two, "\nOne tk notes:", one)
